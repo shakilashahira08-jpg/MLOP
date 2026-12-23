@@ -10,6 +10,7 @@ plotly
 pydantic
 requests
 scikit-learn
+sklearn
 streamlit
 threadpoolctl
 uvicorn
