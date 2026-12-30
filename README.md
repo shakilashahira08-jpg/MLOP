@@ -1,2 +1,2 @@
 # MLOP
-This is lab exercise for Chapter 6
+This is lab report 6 for Chapter 6
